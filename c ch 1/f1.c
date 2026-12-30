@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    printf("helloFDSKFJSDFJSDFJSDKJ world");
+    printf("hello world");
 
     return 0;
 }
